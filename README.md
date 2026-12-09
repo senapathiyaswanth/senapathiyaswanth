@@ -101,7 +101,7 @@ Lately that has grown into **applied AI** — a local‑first voice studio, AI c
 ### 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=senapathiyaswanth&show_icons=true&hide_border=true&theme=github_dark&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senapathiyaswanth&theme=github_dark" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com?user=senapathiyaswanth&hide_border=true&theme=github-dark-blue" alt="GitHub streak"/>
 </p>
 
